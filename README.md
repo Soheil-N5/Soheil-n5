@@ -1,58 +1,32 @@
-<h1 align="center">Hi there! I'm Soheil 👋</h1>
+<h1 align="center">Soheil Nouri</h1>
 
 <p align="center">
-Frontend Developer | 
-Computer Science Student | Passionate about building, learning, and creating digital experiences  
+  <strong>Computer Science Undergraduate · HCI & AI Researcher · Software Engineer</strong><br/>
+  Bridging human cognition, interpretable algorithms, and production-grade web & mobile systems.
 </p>
 
 ---
 
-### 🧠 About Me
+### About Me
 
-- 🎓 Computer Science student focused on software development  
-- 📝 Writing a research paper in the field of AI 
-- 🚀 Currently building my own tech business  
-- 🎯 Goals: land a professional developer role, pursue academic studies abroad, and build a dream team  
+I am a Computer Science student at the **University of Guilan**, working at the intersection of **Human-Computer Interaction (HCI)**, **Adaptive User Interfaces**, and **Artificial Intelligence**. I enjoy building systems that do not merely function, but understand and respect human agency—pairing empirical research rigor with clean software architecture.
+
+- **Research Focus:** Sensor-free cognitive load modeling, adaptive UIs, human-AI interaction, and combinatorial optimization.
+- **Currently Leading:** **CogniMouse** — an end-to-end telemetry SDK, experimental platform, and statistical/ML pipeline for estimating cognitive load through naturalistic mouse dynamics.
+- **Industry Background:** 2 years of experience engineering a digital health mobile application (**dlady**) with React Native.
 
 ---
 
-### ⚒️ Skills
+### Selected Research & Projects
 
-```js
-// Languages:
-JavaScript (ES6+), HTML5, CSS3
+#### **CogniMouse** — *Sensor-Free Cognitive Load Estimation Platform*
+*Research Lead & System Architect*
+- Engineered a **100% DOM-free TypeScript Telemetry SDK** (`60–100+ Hz` via `getCoalescedEvents`, IndexedDB double-buffering, zero-data-loss architecture) deployable across web environments and as a Manifest V3 Chrome Extension.
+- Built a controlled **2×2 within-subjects experimental platform** (Next.js App Router, TypeScript, Tailwind CSS, Supabase) incorporating ISO 9241-411 motor baselines and psychometric ground-truth instruments.
+- Designed the offline analytical pipeline using **Linear Mixed-Effects Models (LMM)** and time-series machine learning to disentangle intrinsic, extraneous, and germane cognitive load.
 
-// Frameworks & Libraries:
-React.js, React Native
-
-// Tools:
-Expo, AsyncStorage
-
-// UI/UX:
-Responsive Design, Clean UI
-```
-💼 Projects
-🔗 GigsBio — Personal Link Manager (Private Repository)
-A modern platform that allows users to create and share a personal profile with multiple links — similar to Linktree.
-
-Key Features:
-
-Secure authentication using Supabase
-
-Unique username registration system
-
-User dashboard to add and manage links
-
-Public profile at /u/{username}
-
-Built with Next.js App Router, Tailwind CSS, and Supabase
-
-⚠️ This is a private repository developed as part of my personal business.
-
-📫 Contact Me
-📧 Email: sohylnoor1473@gmail.com
-
-💼 LinkedIn: linkedin.com/in/soheil-noori
-
-<!-- - 🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle) -->
-<p align="center"> ❤️ Always open to collaboration, learning, and building awesome things together! </p> 
+#### **APEX-TSPTW** — *Hybrid CSP & Metaheuristic Solver for TSPTW*
+*Co-Author & Algorithm Designer · Private Academic Repository*
+- Designed an interpretable, pure-Python hybrid solver for the **Traveling Salesman Problem with Time Windows** under strict single-core budgets (NeurIPS 2024 PIP benchmark).
+- Combined bitwise precedence propagation, topological-frontier CSP search, $O(1)$ subpath-concatenation VND, and adaptive large neighborhood search (ALNS) with simulated annealing and an elite pool.
+- Achieved **0.00% failure rate** across all public benchmarks and unseen stress tests, outperforming LKH-3 reference tour lengths (`-0.50%` overall gap on TSPTW Arena,
