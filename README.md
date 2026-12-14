@@ -29,4 +29,36 @@ I am a Computer Science student at the **University of Guilan**, working at the 
 *Co-Author & Algorithm Designer · Private Academic Repository*
 - Designed an interpretable, pure-Python hybrid solver for the **Traveling Salesman Problem with Time Windows** under strict single-core budgets (NeurIPS 2024 PIP benchmark).
 - Combined bitwise precedence propagation, topological-frontier CSP search, $O(1)$ subpath-concatenation VND, and adaptive large neighborhood search (ALNS) with simulated annealing and an elite pool.
-- Achieved **0.00% failure rate** across all public benchmarks and unseen stress tests, outperforming LKH-3 reference tour lengths (`-0.50%` overall gap on TSPTW Arena,
+- Achieved **0.00% failure rate** across all public benchmarks and unseen stress tests, outperforming LKH-3 reference tour lengths (`-0.50%` overall gap on TSPTW Arena, `0/80` losses on public runs).
+
+#### **dlady** — *Digital Health Mobile Application*
+*Frontend / Mobile Developer (2024 – 2026)*
+- Developed and maintained production mobile interfaces and user workflows in **React Native**, focusing on reliability, responsiveness, and everyday usability in digital health tracking.
+
+#### **GigsBio** — *Personal Link Management Platform*
+*Creator · Private Repository*
+- Built a full-stack profile and link manager with unique username routing (`/u/{username}`), authentication, and a management dashboard using **Next.js (App Router)**, **Tailwind CSS**, and **Supabase**.
+
+---
+
+### Technical Stack
+
+| Domain | Technologies & Methods |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript (ES6+), Python, SQL, R, HTML5, CSS3 |
+| **Web & Mobile** | React, Next.js (App Router), React Native, Expo, Tailwind CSS |
+| **Backend & Storage** | Supabase, PostgreSQL, IndexedDB, Realtime WebSockets |
+| **Research, AI & Stats** | NumPy, SciPy, pandas, scikit-learn, Linear Mixed Models (`lme4`), Combinatorial Optimization (CSP, VND, ALNS) |
+| **Engineering** | Git, GitHub Actions (CI), Chrome Extensions (Manifest V3), System Architecture & UML |
+
+---
+
+### Connect
+
+- **Email:** [sohylnoor1473@gmail.com](mailto:sohylnoor1473@gmail.com)
+- **LinkedIn:** [linkedin.com/in/soheil-noori](https://linkedin.com/in/soheil-noori)
+<!-- - **Portfolio:** [your-portfolio-url](https://your-portfolio-url) -->
+
+<p align="center">
+  <em>Always open to thoughtful research collaborations, challenging engineering problems, and meaningful conversations.</em>
+</p>
